@@ -26,6 +26,8 @@ def _load():
 def describe_stats(column: str = "kwh") -> dict:
     """数据整体画像：样本量、区间、均值、按区域的均值。"""
     df = _load()
+    if df.empty:
+        return {"error": "数据为空：没有读到任何行"}
     if column not in df.columns:
         return {"error": f"列 {column} 不存在，可选：{list(df.columns)}"}
     s = pd.to_numeric(df[column], errors="coerce").dropna()
