@@ -90,7 +90,7 @@ python make_demo_data.py     # → data/energy.csv（270 行）
 ## 对比实验：阈值与基准
 
 `compare_experiment.py` 跑 z ∈ {2.0, 2.5, 3.0} × 分区/全局 六种组合，完整报告见
-[docs/对比实验.md](docs/对比实验.md)：
+[对比实验.md](对比实验.md)：
 
 ```bash
 python compare_experiment.py
@@ -119,9 +119,9 @@ src/agent.py           SYSTEM_PROMPT + run_agent 循环
 src/llm.py             client 构造 / DryRunClient / 模型名
 src/report.py          轨迹落盘为 Markdown
 src/main.py            argparse CLI
-tests/test_tools.py    11 个单元测试
+test_tools.py          11 个单元测试（pytest 自动发现，根目录即可）
 compare_experiment.py  阈值 × 基准的对比实验
-docs/对比实验.md        实验报告
+对比实验.md             实验报告
 make_demo_data.py      生成可复现的示例数据
 ```
 
